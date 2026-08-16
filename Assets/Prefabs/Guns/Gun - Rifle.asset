@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b393693062146384c8e62bc9f56ae1e7, type: 3}
+  m_Name: Gun - Rifle
+  m_EditorClassIdentifier: Assembly-CSharp::gunStats
+  gunModel: {fileID: 1693015003675084808, guid: 326ebaf3d6fdbf44794dc4001f3f20ff, type: 3}
+  sprite: {fileID: 21300000, guid: 745dcc668a176af40a87b8b7a79e941e, type: 3}
+  shootDamage: 1
+  shootDist: 150
+  shootRate: 0
+  ammoCur: 117
+  ammoMax: 117
+  reloadTime: 0.5
+  reloadSound: {fileID: 8300000, guid: 4cb6f405f9e654949bb0596a98b3f751, type: 3}
+  hitEffect: {fileID: 5584602140419805224, guid: 4d5386e8a70034148885447cd6a0a582, type: 3}
+  shootSound:
+  - {fileID: 8300000, guid: 5ae51d5c646e4e54da328b3672c906d1, type: 3}
+  shootSoundVol: 0.2
